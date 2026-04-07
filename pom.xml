@@ -6,7 +6,7 @@
     <groupId>com.liferay.faces</groupId>
     <artifactId>primefaces-parent</artifactId>
     <packaging>pom</packaging>
-    <version>15.0.6.LIFERAY-PATCHED-1</version>
+    <version>15.0.6.LIFERAY-PATCHED-2</version>
 
     <name>PrimeFaces Parent</name>
     <url>https://www.primefaces.org</url>

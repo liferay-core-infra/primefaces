@@ -4,7 +4,7 @@
     <parent>
         <groupId>com.liferay.faces</groupId>
         <artifactId>primefaces-parent</artifactId>
-        <version>15.0.6.LIFERAY-PATCHED-1</version>
+        <version>15.0.6.LIFERAY-PATCHED-2</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
     <artifactId>primefaces-themes</artifactId>
